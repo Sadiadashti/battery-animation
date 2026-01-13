@@ -1,0 +1,52 @@
+body{
+    justify-content: center;
+    background-image: url(cur.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+} 
+.battery{
+    width: 200px;
+    height: 400px;
+    border: 3px solid black;
+    position: relative;
+    bottom: -100px;
+    left: 530px;
+    animation-name: battery;
+    animation-duration: 10s;
+    animation-delay: 2s;
+}
+ /* .color{
+    animation-name: battery;
+    animation-duration: 10s;
+    animation-delay: 2s;
+}  */
+.box{
+    width: 30px;
+    border:3px solid black ;
+    height:10px ;
+    position: relative;
+    top: -18px;
+    left: 80px;
+}
+.color{
+    top: 200px;
+}
+@keyframes battery {
+    0%{
+        background-color: red;
+        height: 100px;
+    }
+    25%{
+        background-color: orange;
+        height: 200px;
+    }
+    50%{
+        background-color: yellow;
+        height:300px;
+    }
+    100%{
+        background-color: green;
+        height: 400px;
+    }
+
+}
